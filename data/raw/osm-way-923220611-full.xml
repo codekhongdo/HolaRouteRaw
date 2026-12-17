@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (3252456 spike-06.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="8570260332" visible="true" version="2" changeset="122746277" timestamp="2022-06-23T08:37:36Z" user="hieuvan" uid="2678766" lat="21.0140992" lon="105.5171370"/>
+ <node id="8570260333" visible="true" version="2" changeset="122746277" timestamp="2022-06-23T08:37:36Z" user="hieuvan" uid="2678766" lat="21.0097126" lon="105.5164826"/>
+ <node id="8570260334" visible="true" version="2" changeset="174007850" timestamp="2025-10-31T07:56:04Z" user="vietnam321" uid="11196308" lat="21.0048199" lon="105.5173194"/>
+ <node id="8570260335" visible="true" version="6" changeset="190774988" timestamp="2026-10-20T08:09:24Z" user="AvaVTII" uid="24427274" lat="20.9985784" lon="105.5206754"/>
+ <node id="8570260336" visible="true" version="2" changeset="174007826" timestamp="2025-10-31T07:55:03Z" user="vietnam321" uid="11196308" lat="20.9978486" lon="105.5209029"/>
+ <node id="8570260337" visible="true" version="3" changeset="174007826" timestamp="2025-10-31T07:55:03Z" user="vietnam321" uid="11196308" lat="20.9949287" lon="105.5217343"/>
+ <node id="8570260338" visible="true" version="3" changeset="190919100" timestamp="2026-10-23T08:54:03Z" user="aqa_ng" uid="24525112" lat="20.9928059" lon="105.5212194"/>
+ <node id="8570260339" visible="true" version="2" changeset="174007826" timestamp="2025-10-31T07:55:03Z" user="vietnam321" uid="11196308" lat="20.9920139" lon="105.5186391"/>
+ <node id="8570260340" visible="true" version="3" changeset="174007826" timestamp="2025-10-31T07:55:03Z" user="vietnam321" uid="11196308" lat="20.9917886" lon="105.5162733"/>
+ <node id="8570260341" visible="true" version="2" changeset="174007826" timestamp="2025-10-31T07:55:03Z" user="vietnam321" uid="11196308" lat="20.9916734" lon="105.5143904"/>
+ <node id="8570260342" visible="true" version="3" changeset="190914032" timestamp="2026-10-23T06:37:17Z" user="aqa_ng" uid="24525112" lat="20.9912400" lon="105.5075702"/>
+ <node id="8570260343" visible="true" version="2" changeset="139335157" timestamp="2023-08-02T08:45:44Z" user="hieuvan" uid="2678766" lat="20.9913128" lon="105.5033290"/>
+ <node id="8570260344" visible="true" version="2" changeset="139335157" timestamp="2023-08-02T08:45:44Z" user="hieuvan" uid="2678766" lat="20.9924647" lon="105.4988014"/>
+ <node id="8570260348" visible="true" version="2" changeset="139335157" timestamp="2023-08-02T08:45:44Z" user="hieuvan" uid="2678766" lat="20.9940874" lon="105.4935336"/>
+ <node id="8570260349" visible="true" version="2" changeset="139335157" timestamp="2023-08-02T08:45:44Z" user="hieuvan" uid="2678766" lat="20.9963111" lon="105.4946816"/>
+ <node id="8570260350" visible="true" version="1" changeset="101893848" timestamp="2021-03-29T01:02:25Z" user="hieuvan" uid="2678766" lat="20.9983845" lon="105.4916882"/>
+ <node id="8570260351" visible="true" version="2" changeset="139335157" timestamp="2023-08-02T08:45:44Z" user="hieuvan" uid="2678766" lat="20.9975831" lon="105.4879653"/>
+ <node id="8570260352" visible="true" version="3" changeset="123112031" timestamp="2022-07-02T08:54:37Z" user="hieuvan" uid="2678766" lat="20.9988928" lon="105.4874047"/>
+ <node id="8570260353" visible="true" version="2" changeset="123112031" timestamp="2022-07-02T08:54:37Z" user="hieuvan" uid="2678766" lat="20.9996490" lon="105.4869890"/>
+ <node id="8570260354" visible="true" version="2" changeset="123112031" timestamp="2022-07-02T08:54:37Z" user="hieuvan" uid="2678766" lat="21.0022232" lon="105.4857176"/>
+ <node id="8570260355" visible="true" version="4" changeset="139335157" timestamp="2023-08-02T08:45:44Z" user="hieuvan" uid="2678766" lat="21.0043842" lon="105.4852939"/>
+ <node id="8570260356" visible="true" version="4" changeset="139335157" timestamp="2023-08-02T08:45:44Z" user="hieuvan" uid="2678766" lat="21.0055610" lon="105.4875254"/>
+ <node id="8570260357" visible="true" version="4" changeset="139335157" timestamp="2023-08-02T08:45:44Z" user="hieuvan" uid="2678766" lat="21.0155365" lon="105.4880136"/>
+ <node id="8570260358" visible="true" version="4" changeset="139335157" timestamp="2023-08-02T08:45:44Z" user="hieuvan" uid="2678766" lat="21.0172290" lon="105.4896122"/>
+ <node id="8570260359" visible="true" version="2" changeset="122746277" timestamp="2022-06-23T08:37:36Z" user="hieuvan" uid="2678766" lat="21.0189967" lon="105.4976105"/>
+ <node id="8570260360" visible="true" version="2" changeset="122746277" timestamp="2022-06-23T08:37:36Z" user="hieuvan" uid="2678766" lat="21.0197978" lon="105.5054426"/>
+ <node id="8570260361" visible="true" version="1" changeset="101893848" timestamp="2021-03-29T01:02:25Z" user="hieuvan" uid="2678766" lat="21.0200182" lon="105.5118155"/>
+ <node id="8570260362" visible="true" version="1" changeset="101893848" timestamp="2021-03-29T01:02:25Z" user="hieuvan" uid="2678766" lat="21.0201985" lon="105.5167937"/>
+ <node id="8570260363" visible="true" version="3" changeset="139335157" timestamp="2023-08-02T08:45:44Z" user="hieuvan" uid="2678766" lat="21.0201785" lon="105.5174804"/>
+ <node id="9840864490" visible="true" version="3" changeset="139335157" timestamp="2023-08-02T08:45:44Z" user="hieuvan" uid="2678766" lat="21.0125068" lon="105.4874450"/>
+ <node id="9840864513" visible="true" version="1" changeset="122746277" timestamp="2022-06-23T08:37:36Z" user="hieuvan" uid="2678766" lat="21.0184959" lon="105.4939413"/>
+ <node id="9840864514" visible="true" version="2" changeset="139335157" timestamp="2023-08-02T08:45:44Z" user="hieuvan" uid="2678766" lat="21.0181054" lon="105.5174267"/>
+ <node id="9840864515" visible="true" version="1" changeset="122746277" timestamp="2022-06-23T08:37:36Z" user="hieuvan" uid="2678766" lat="21.0169035" lon="105.5173302"/>
+ <node id="9840864516" visible="true" version="4" changeset="190721976" timestamp="2026-10-19T02:39:37Z" user="AvaVTII" uid="24427274" lat="21.0018170" lon="105.5193322"/>
+ <node id="11082972026" visible="true" version="1" changeset="139335157" timestamp="2023-08-02T08:45:44Z" user="hieuvan" uid="2678766" lat="20.9995413" lon="105.4898322"/>
+ <node id="11082972027" visible="true" version="1" changeset="139335157" timestamp="2023-08-02T08:45:44Z" user="hieuvan" uid="2678766" lat="20.9979137" lon="105.4887271"/>
+ <node id="11287631710" visible="true" version="2" changeset="190721976" timestamp="2026-10-19T02:39:37Z" user="AvaVTII" uid="24427274" lat="21.0003130" lon="105.5201615"/>
+ <node id="13271767368" visible="true" version="1" changeset="174007850" timestamp="2025-10-31T07:56:04Z" user="vietnam321" uid="11196308" lat="21.0029093" lon="105.5186176"/>
+ <node id="13271767369" visible="true" version="1" changeset="174007850" timestamp="2025-10-31T07:56:04Z" user="vietnam321" uid="11196308" lat="21.0035077" lon="105.5181509"/>
+ <node id="13271767370" visible="true" version="1" changeset="174007850" timestamp="2025-10-31T07:56:04Z" user="vietnam321" uid="11196308" lat="21.0049851" lon="105.5171531"/>
+ <node id="13271767371" visible="true" version="1" changeset="174007850" timestamp="2025-10-31T07:56:04Z" user="vietnam321" uid="11196308" lat="21.0060267" lon="105.5166811"/>
+ <node id="13271767372" visible="true" version="1" changeset="174007850" timestamp="2025-10-31T07:56:04Z" user="vietnam321" uid="11196308" lat="21.0067078" lon="105.5165470"/>
+ <node id="13271767373" visible="true" version="2" changeset="190722224" timestamp="2026-10-19T03:00:06Z" user="ngocthienvtii" uid="24524915" lat="21.0073671" lon="105.5165449"/>
+ <node id="13271821049" visible="true" version="2" changeset="190721976" timestamp="2026-10-19T02:39:37Z" user="AvaVTII" uid="24427274" lat="21.0006292" lon="105.5200190"/>
+ <node id="13271821050" visible="true" version="2" changeset="190721976" timestamp="2026-10-19T02:39:37Z" user="AvaVTII" uid="24427274" lat="21.0009830" lon="105.5198263"/>
+ <node id="13271821051" visible="true" version="2" changeset="190721976" timestamp="2026-10-19T02:39:37Z" user="AvaVTII" uid="24427274" lat="21.0014462" lon="105.5195459"/>
+ <node id="13271821095" visible="true" version="1" changeset="174007826" timestamp="2025-10-31T07:55:03Z" user="vietnam321" uid="11196308" lat="20.9913729" lon="105.5107427"/>
+ <node id="13271821096" visible="true" version="1" changeset="174007826" timestamp="2025-10-31T07:55:03Z" user="vietnam321" uid="11196308" lat="20.9920690" lon="105.5191648"/>
+ <node id="13271821100" visible="true" version="1" changeset="174007826" timestamp="2025-10-31T07:55:03Z" user="vietnam321" uid="11196308" lat="20.9923895" lon="105.5202323"/>
+ <node id="13271821101" visible="true" version="1" changeset="174007826" timestamp="2025-10-31T07:55:03Z" user="vietnam321" uid="11196308" lat="20.9921792" lon="105.5196369"/>
+ <node id="13271821102" visible="true" version="2" changeset="190919100" timestamp="2026-10-23T08:54:03Z" user="aqa_ng" uid="24525112" lat="20.9929561" lon="105.5213545"/>
+ <node id="13271821103" visible="true" version="2" changeset="190919100" timestamp="2026-10-23T08:54:03Z" user="aqa_ng" uid="24525112" lat="20.9931267" lon="105.5214552"/>
+ <node id="13271821104" visible="true" version="1" changeset="174007826" timestamp="2025-10-31T07:55:03Z" user="vietnam321" uid="11196308" lat="20.9934814" lon="105.5216297"/>
+ <node id="13271821105" visible="true" version="1" changeset="174007826" timestamp="2025-10-31T07:55:03Z" user="vietnam321" uid="11196308" lat="20.9936091" lon="105.5216566"/>
+ <node id="14292744813" visible="true" version="1" changeset="190638992" timestamp="2026-10-17T08:48:15Z" user="sanhsinchao" uid="24524911" lat="20.9917257" lon="105.5152072"/>
+ <node id="14302101881" visible="true" version="1" changeset="190774988" timestamp="2026-10-20T08:09:24Z" user="AvaVTII" uid="24427274" lat="20.9984406" lon="105.5207141"/>
+ <node id="14305399242" visible="true" version="1" changeset="190820026" timestamp="2026-10-21T06:43:34Z" user="AvaVTII" uid="24427274" lat="20.9919170" lon="105.5174570"/>
+ <node id="14305399243" visible="true" version="1" changeset="190820026" timestamp="2026-10-21T06:43:34Z" user="AvaVTII" uid="24427274" lat="20.9918549" lon="105.5167405"/>
+ <node id="14305399244" visible="true" version="1" changeset="190820026" timestamp="2026-10-21T06:43:34Z" user="AvaVTII" uid="24427274" lat="20.9918282" lon="105.5164511"/>
+ <node id="14392691382" visible="true" version="2" changeset="192282873" timestamp="2026-11-21T19:48:14Z" user="xuanhuong39" uid="24092123" lat="21.0147237" lon="105.5171594"/>
+ <node id="14392691627" visible="true" version="2" changeset="192282873" timestamp="2026-11-21T19:48:14Z" user="xuanhuong39" uid="24092123" lat="21.0163435" lon="105.5172979"/>
+ <way id="923220611" visible="true" version="19" changeset="192282873" timestamp="2026-11-21T19:48:14Z" user="xuanhuong39" uid="24092123">
+  <nd ref="8570260363"/>
+  <nd ref="8570260362"/>
+  <nd ref="8570260361"/>
+  <nd ref="8570260360"/>
+  <nd ref="8570260359"/>
+  <nd ref="9840864513"/>
+  <nd ref="8570260358"/>
+  <nd ref="8570260357"/>
+  <nd ref="9840864490"/>
+  <nd ref="8570260356"/>
+  <nd ref="8570260355"/>
+  <nd ref="8570260354"/>
+  <nd ref="8570260353"/>
+  <nd ref="8570260352"/>
+  <nd ref="8570260351"/>
+  <nd ref="11082972027"/>
+  <nd ref="11082972026"/>
+  <nd ref="8570260350"/>
+  <nd ref="8570260349"/>
+  <nd ref="8570260348"/>
+  <nd ref="8570260344"/>
+  <nd ref="8570260343"/>
+  <nd ref="8570260342"/>
+  <nd ref="13271821095"/>
+  <nd ref="8570260341"/>
+  <nd ref="14292744813"/>
+  <nd ref="8570260340"/>
+  <nd ref="14305399244"/>
+  <nd ref="14305399243"/>
+  <nd ref="14305399242"/>
+  <nd ref="8570260339"/>
+  <nd ref="13271821096"/>
+  <nd ref="13271821101"/>
+  <nd ref="13271821100"/>
+  <nd ref="8570260338"/>
+  <nd ref="13271821102"/>
+  <nd ref="13271821103"/>
+  <nd ref="13271821104"/>
+  <nd ref="13271821105"/>
+  <nd ref="8570260337"/>
+  <nd ref="8570260336"/>
+  <nd ref="14302101881"/>
+  <nd ref="8570260335"/>
+  <nd ref="11287631710"/>
+  <nd ref="13271821049"/>
+  <nd ref="13271821050"/>
+  <nd ref="13271821051"/>
+  <nd ref="9840864516"/>
+  <nd ref="13271767368"/>
+  <nd ref="13271767369"/>
+  <nd ref="8570260334"/>
+  <nd ref="13271767370"/>
+  <nd ref="13271767371"/>
+  <nd ref="13271767372"/>
+  <nd ref="13271767373"/>
+  <nd ref="8570260333"/>
+  <nd ref="8570260332"/>
+  <nd ref="14392691382"/>
+  <nd ref="14392691627"/>
+  <nd ref="9840864515"/>
+  <nd ref="9840864514"/>
+  <nd ref="8570260363"/>
+  <tag k="amenity" v="university"/>
+  <tag k="check_date" v="2025-01-06"/>
+  <tag k="education" v="university"/>
+  <tag k="name" v="Đại học Quốc gia Hà Nội tại Hòa Lạc"/>
+  <tag k="name:en" v="Vietnam National University – Hoa Lac Campus"/>
+ </way>
+</osm>
