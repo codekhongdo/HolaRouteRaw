@@ -1,7 +1,5 @@
 # Dữ liệu thô & file đề bài nặng (ngoài Git theo R4/R5)
 data/raw/tools/
-*.osm.pbf
-*.pbf
 *.gr.gz
 *.co.gz
 DANH SÁCH BÀI TẬP LỚN.pdf
